@@ -1,1 +1,4 @@
 .venv/
+.env
+.browser_profile/
+test_api.py
